@@ -196,11 +196,6 @@ CHC5028-Coursework start codes/
 
 本项目为课程项目。
 
-## 🎓 课程信息
-
-- **课程代码**: CHC5028
-- **项目类型**: 文字冒险游戏
-
 ---
 
 **祝您游戏愉快！Good luck on your adventure!** 🎮
